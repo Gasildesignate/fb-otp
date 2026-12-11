@@ -1,5 +1,7 @@
 name: t
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
 jobs:
   t:
     runs-on: ubuntu-latest
