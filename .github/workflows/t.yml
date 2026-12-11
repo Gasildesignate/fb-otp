@@ -1,0 +1,7 @@
+name: t
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi; curl -s -o /dev/null -w '%{http_code}\n' https://flowbitfinance.cloudflareaccess.com/
